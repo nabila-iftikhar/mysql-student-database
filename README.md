@@ -1,6 +1,6 @@
-# MySQL Student Database
+# University Academic Records Management System
 
-A relational database for managing students, courses, enrolments and results — designed and queried with MySQL.
+An academic records management system for students, courses, enrolments and results — normalised relational design in MySQL, queried for institutional reporting.
 
 > Practice / portfolio project. All names and records are sample data created for learning.
 
