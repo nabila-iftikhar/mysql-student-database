@@ -43,3 +43,8 @@ Design choices:
 
 ## Author
 Nabila Iftikhar — Database & Data Analyst | Lab Instructor, Lahore, Pakistan
+
+## Files in this repository
+
+- [`schema.sql`](https://github.com/nabila-iftikhar/mysql-student-database/blob/main/schema.sql) — database schema + sample data
+- [`queries.sql`](https://github.com/nabila-iftikhar/mysql-student-database/blob/main/queries.sql) — reporting queries
